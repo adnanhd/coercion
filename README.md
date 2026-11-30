@@ -119,7 +119,7 @@ have. `.github/workflows/python-package.yml` runs flake8, mypy and pytest on
 Python 3.5 to 3.8.
 
 ### On this machine
-The checkout is `~/src/personal/coercion`. Neither `coercion` nor `map_ops`
+The checkout is `~/src/misc/pylibs/coercion`. Neither `coercion` nor `map_ops`
 is installed, so the tests do not run here.
 
 ### License
